@@ -1,0 +1,101 @@
+{
+  "users": [
+    { "name": "alex", "avatar": "./images/man.png" },
+    { "name": "bella", "avatar": "./images/woman.png" },
+    { "name": "chris", "avatar": "./images/man.png" },
+    { "name": "diana", "avatar": "./images/woman.png" },
+    { "name": "eric", "avatar": "./images/man.png" },
+    { "name": "fiona", "avatar": "./images/woman.png" }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "user": { "name": "alex", "avatar": "./images/man.png" },
+      "image": "./images/img01.png",
+      "caption": "서울의 가을 하늘 🍁",
+      "likes": 324,
+      "time": "2시간 전",
+      "location": "Seoul, Korea",
+      "comments": [
+        { "user": "bella", "text": "색감이 너무 예뻐요" },
+        { "user": "chris", "text": "가을 느낌 난다!" },
+        { "user": "diana", "text": "사진 잘 찍으시네요" }
+      ]
+    },
+    {
+      "id": 2,
+      "user": { "name": "bella", "avatar": "./images/woman.png" },
+      "image": "./images/img02.jpg",
+      "caption": "카페에서 여유 ☕",
+      "likes": 512,
+      "time": "5시간 전",
+      "location": "Gangnam",
+      "comments": [
+        { "user": "alex", "text": "분위기 최고" },
+        { "user": "eric", "text": "여기 어디에요?" },
+        { "user": "fiona", "text": "메뉴 추천해주세요!" }
+      ]
+    },
+    {
+      "id": 3,
+      "user": { "name": "chris", "avatar": "./images/man.png" },
+      "image": "./images/img03.jpg",
+      "caption": "러닝 완료! 🏃‍♂️",
+      "likes": 201,
+      "time": "1시간 전",
+      "location": "Han River",
+      "comments": [
+        { "user": "alex", "text": "대단해요!" },
+        { "user": "bella", "text": "건강미 뿜뿜" },
+        { "user": "diana", "text": "한강 러닝 최고" }
+      ]
+    },
+    {
+      "id": 4,
+      "user": { "name": "diana", "avatar": "./images/woman.png" },
+      "image": "./images/img04.png",
+      "caption": "전시회 다녀왔어요 🎨",
+      "likes": 742,
+      "time": "어제",
+      "location": "Seongsu",
+      "comments": [
+        { "user": "fiona", "text": "저도 가보고 싶어요" },
+        { "user": "eric", "text": "작품 멋지네요" },
+        { "user": "chris", "text": "영감 얻고 갑니다" }
+      ]
+    },
+    {
+      "id": 5,
+      "user": { "name": "eric", "avatar": "./images/man.png" },
+      "image": "./images/img05.jpg",
+      "caption": "저녁 파스타 🍝",
+      "likes": 185,
+      "time": "3시간 전",
+      "location": "Home",
+      "comments": [
+        { "user": "alex", "text": "맛있겠다!" },
+        { "user": "bella", "text": "레시피 알려주세요" }
+      ]
+    },
+    {
+      "id": 6,
+      "user": { "name": "fiona", "avatar": "./images/woman.png" },
+      "image": "./images/img06.jpg",
+      "caption": "고양이와 함께 🐱",
+      "likes": 990,
+      "time": "방금",
+      "location": "Home",
+      "comments": [
+        { "user": "diana", "text": "너무 귀여워요" },
+        { "user": "chris", "text": "심쿵" },
+        { "user": "alex", "text": "좋아요 눌렀어요" }
+      ]
+    },
+    { "id": 7, "user": { "name": "alex", "avatar": "./images/man.png" }, "image": "./images/img07.jpg", "caption": "드라이브 중", "likes": 300, "time": "2일 전", "location": "Incheon", "comments": [{ "user": "bella", "text": "경치 굿" }] },
+    { "id": 8, "user": { "name": "bella", "avatar": "./images/woman.png" }, "image": "./images/img08.jpg", "caption": "독서 타임", "likes": 260, "time": "6시간 전", "location": "Home", "comments": [{ "user": "eric", "text": "추천 책 있어요?" }] },
+    { "id": 9, "user": { "name": "chris", "avatar": "./images/man.png" }, "image": "./images/img09.jpg", "caption": "산책", "likes": 180, "time": "3시간 전", "location": "Park", "comments": [{ "user": "alex", "text": "공기 좋겠다" }] },
+    { "id": 10, "user": { "name": "diana", "avatar": "./images/woman.png" }, "image": "./images/img10.jpg", "caption": "하늘 사진", "likes": 450, "time": "어제", "location": "Seoul", "comments": [{ "user": "fiona", "text": "힐링" }] }
+  ]
+}
+
+
